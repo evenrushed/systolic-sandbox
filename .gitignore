@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+sim_build/
+results.xml
+*.vcd
+*.fst
+*.pyc
+
+# Dataset and generated model files
+data/
+model/*.npz
